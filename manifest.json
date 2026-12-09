@@ -1,0 +1,41 @@
+{
+  "id": "audiomuse",
+  "name": "AudioMuse Sonic Radio",
+  "version": "0.1.1",
+  "api": 1,
+  "description": "Powers song radio with AudioMuse-AI sonic analysis: starting radio from a Library song queues sonically similar tracks instead of Aurral's own picks.",
+  "uses": [
+    "Your AudioMuse server",
+    "Aurral's API as admin"
+  ],
+  "settings": [
+    {
+      "key": "audioMuseUrl",
+      "label": "AudioMuse URL",
+      "type": "text",
+      "required": true,
+      "help": "The AudioMuse web UI address, like http://192.168.1.50:8000. Aurral must be able to reach it."
+    },
+    {
+      "key": "apiToken",
+      "label": "API token",
+      "type": "password",
+      "required": true,
+      "help": "The AudioMuse API token, set under Administration > Setup Wizard > Authentication. Bearer auth only works once a token is set there."
+    },
+    {
+      "key": "serverName",
+      "label": "AudioMuse server name",
+      "type": "text",
+      "help": "Only when AudioMuse serves more than one music server: the name it gave this Aurral (for example 'aurral'). Leave empty when Aurral is the only or the default server."
+    }
+  ],
+  "test": true,
+  "actions": [],
+  "events": [],
+  "downloadSource": null,
+  "importList": null,
+  "radio": true,
+  "schedule": "15m",
+  "apiAccess": true
+}
